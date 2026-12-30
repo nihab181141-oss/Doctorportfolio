@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-cerulean-50: #e8f6fc;
+  --color-cerulean-100: #cbeaf7;
+  --color-cerulean-400: #1aa0d3;
+  --color-cerulean-500: #0a87bd;
+  --color-cerulean-600: #0583b9;
+  --color-cerulean-700: #0475a6;
+  --color-cerulean-800: #036995;
+  --color-cerulean-900: #02587e;
+  --color-cerulean-950: #024666;
+  --color-ink: #0f2537;
+  --color-ink-muted: #526878;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #0583b9;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid rgba(255, 255, 255, 0.85);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Seamless edge mask for the studio portrait so the blue backdrop merges invisibly into the hero gradient */
+.hero-portrait-blend {
+  mask-image: linear-gradient(to right, transparent 0%, black 14%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 7%, black 100%);
+  mask-composite: intersect;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 14%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 7%, black 100%);
+  -webkit-mask-composite: source-in;
+}
+
+/* Subtle dot pattern accent */
+.clinic-dot-grid {
+  background-image: radial-gradient(rgba(15, 37, 55, 0.25) 1.5px, transparent 1.5px);
+  background-size: 9px 9px;
+}
+
+.clinic-dot-grid-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1.5px, transparent 1.5px);
+  background-size: 10px 10px;
+}

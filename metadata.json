@@ -1,0 +1,6 @@
+{
+  "name": "Sanara — Family Medicine & Care",
+  "description": "Compassionate family medicine, internal care, diagnostics, and specialist consultations by Dr. Harper Emily and the Sanara medical team.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
